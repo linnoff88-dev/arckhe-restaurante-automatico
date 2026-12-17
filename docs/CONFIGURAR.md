@@ -21,7 +21,7 @@ O cadastro é lido ao ligar. Nome, preço e receita mudam; mesa, prato, insumo e
 
 | Variável | Para que serve |
 |---|---|
-| `RESERVAS_URL`, `RESERVAS_TOKEN` | Liga ao projeto [reserva-restaurante](https://github.com/inematds/reserva-restaurante): reconhece quem reservou e guarda a mesa. Testado só com um servidor simulado |
+| `RESERVAS_URL`, `RESERVAS_TOKEN` | Liga ao projeto [reserva-restaurante](https://github.com/linnoff88-dev/reserva-restaurante): reconhece quem reservou e guarda a mesa. Testado só com um servidor simulado |
 | `PIX_SEGREDO` | Aceita o aviso de pagamento do banco em `POST /api/pix/aviso`, com o cabeçalho `X-Segredo` e o corpo `{"txid": "...", "valor": 1400}` |
 
 ## Abrir para os celulares

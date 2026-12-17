@@ -12,7 +12,7 @@ Consulta de 16/12/2026. Lemos as páginas oficiais; **nenhum sistema foi testado
 |---|---|---|
 | [Get In](https://restaurante.getinapp.com.br/) | Reserva, fila digital e cardápio num plano; faz parte do ecossistema iFood | R$ 100 por mês, depois de 30 dias grátis |
 | [Tagme](https://tagme.com.br/produtos/reservas-online) | Reserva pelo Google, Instagram e site, confirmação no WhatsApp, pagamento antecipado | sob consulta |
-| [reserva-restaurante](https://github.com/inematds/reserva-restaurante) | Projeto aberto do INEMA: reserva, confirmação, espera e chat | grátis |
+| [reserva-restaurante](https://github.com/linnoff88-dev/reserva-restaurante) | Projeto aberto do ARCKHÉ AI: reserva, confirmação, espera e chat | grátis |
 
 IA no WhatsApp, pesquisa de satisfação e histórico do cliente aparecem na página do Get In, mas ela não diz se entram nos R$ 100.
 

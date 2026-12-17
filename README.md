@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Restaurante automático](guia/assets/banner.jpg)](https://inematds.github.io/restaurante-automatico/guia/)
+[![Restaurante automático](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-restaurante-automatico/guia/)
 
 ## O que é
 
@@ -10,7 +10,7 @@ Um sistema gratuito para o seu restaurante em que o cliente pede pelo celular e 
 
 ## 📖 Guia de uso
 
-Guia completo: **https://inematds.github.io/restaurante-automatico/guia/**
+Guia completo: **https://linnoff88-dev.github.io/arckhe-restaurante-automatico/guia/**
 
 Construir do zero: **[PLAYBOOK.md](PLAYBOOK.md)** · Versões 1, 2 e 3: **[docs/VERSOES.md](docs/VERSOES.md)** · Sistemas prontos do mercado: **[docs/MERCADO.md](docs/MERCADO.md)** · O plano e os 10%: **[docs/PLANO.md](docs/PLANO.md)**
 
@@ -19,7 +19,7 @@ Construir do zero: **[PLAYBOOK.md](PLAYBOOK.md)** · Versões 1, 2 e 3: **[docs/
 Cole no Claude Code ou no Codex:
 
 ```text
-Leia o repositório https://github.com/inematds/restaurante-automatico (README, docs/PLANO.md, docs/VERSOES.md e docs/CONFIGURAR.md). Explique em linguagem simples o que ele faz, o que não faz e se serve para o meu restaurante. Não instale nem mude nada antes do meu sim. Com o meu sim, baixe numa pasta minha, rode os testes, ligue a demonstração e me mostre cada tela. Depois me pergunte as mesas, os pratos, as receitas e os fornecedores e preencha a configuração comigo.
+Leia o repositório https://github.com/linnoff88-dev/arckhe-restaurante-automatico (README, docs/PLANO.md, docs/VERSOES.md e docs/CONFIGURAR.md). Explique em linguagem simples o que ele faz, o que não faz e se serve para o meu restaurante. Não instale nem mude nada antes do meu sim. Com o meu sim, baixe numa pasta minha, rode os testes, ligue a demonstração e me mostre cada tela. Depois me pergunte as mesas, os pratos, as receitas e os fornecedores e preencha a configuração comigo.
 ```
 
 ---
@@ -29,7 +29,7 @@ Leia o repositório https://github.com/inematds/restaurante-automatico (README, 
 Precisa de Python 3.10 ou mais novo. Não instala nenhum pacote. Testado em Linux com Python 3.12.
 
 ```sh
-git clone https://github.com/inematds/restaurante-automatico
+git clone https://github.com/linnoff88-dev/arckhe-restaurante-automatico
 cd restaurante-automatico
 ./restaurante demo
 ```
@@ -101,7 +101,7 @@ Rode cada um numa demonstração recém-ligada. O segundo usa os prints do prime
 - **Não recebe cartão pela tela**, não recebe pedido do iFood e não cuida de entrega.
 - **A câmera ainda não vê.** As regras e os avisos existem e foram testados com uma câmera simulada. Falta ligar o detector de pessoas.
 - **Os avisos do Painel tocam só com a página aberta.**
-- A ligação com o [reserva-restaurante](https://github.com/inematds/reserva-restaurante) foi testada só com um servidor simulado.
+- A ligação com o [reserva-restaurante](https://github.com/linnoff88-dev/reserva-restaurante) foi testada só com um servidor simulado.
 - As telas estão só em português, e o pagamento é o Pix, do Brasil.
 - Não foi testado em Windows nem usado num restaurante de verdade.
 
@@ -111,4 +111,4 @@ Escuta só na própria máquina. Para os celulares, veja [Abrir para os celulare
 
 ## Licença
 
-[MIT](LICENSE). Grátis e aberto, no [INEMA.CLUB](https://inema.club).
+[MIT](LICENSE). Grátis e aberto, no [ARCKHÉ AI](https://arckhe).

@@ -7,7 +7,7 @@ const resumo = h('p.mut');
 function pintar() {
   const { width: w, height: a } = quadro; ctx.clearRect(0, 0, w, a); if (foto.width) ctx.drawImage(foto, 0, 0, w, a);
   const forma = (z, cor, nome) => { if (!z.length) return; ctx.beginPath(); z.forEach(([x, y], i) => ctx[i ? 'lineTo' : 'moveTo'](x * w, y * a)); ctx.closePath(); ctx.strokeStyle = cor; ctx.lineWidth = 4; ctx.stroke(); for (const [x, y] of z) { ctx.fillStyle = cor; ctx.fillRect(x * w - 5, y * a - 5, 10, 10); } if (nome) { ctx.font = 'bold 22px sans-serif'; ctx.fillText(nome, z[0][0] * w + 8, z[0][1] * a - 10); } };
-  for (const [id, z] of Object.entries(zonas)) forma(z, '#4ade80', nomes.find(m => m.id === id)?.nome); forma(pontos, '#FACC15');
+  for (const [id, z] of Object.entries(zonas)) forma(z, '#4ade80', nomes.find(m => m.id === id)?.nome); forma(pontos, '#6C67BD');
   resumo.textContent = `${Object.keys(zonas).length} de ${nomes.length} mesas marcadas.`;
 }
 foto.onload = () => { quadro.width = 1120; quadro.height = Math.round(1120 * foto.height / foto.width); pintar(); };

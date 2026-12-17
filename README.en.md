@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Automatic Restaurant](guia/assets/banner-en.jpg)](https://inematds.github.io/restaurante-automatico/guia/en/)
+[![Automatic Restaurant](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-restaurante-automatico/guia/en/)
 
 ## What it is
 
@@ -10,7 +10,7 @@ A free system for your restaurant. Customers order on their phones, and the syst
 
 ## 📖 User guide
 
-Full guide: **https://inematds.github.io/restaurante-automatico/guia/en/**
+Full guide: **https://linnoff88-dev.github.io/arckhe-restaurante-automatico/guia/en/**
 
 Build from scratch: **[PLAYBOOK.en.md](PLAYBOOK.en.md)** · Versions 1, 2, and 3: **[docs/VERSOES.md](docs/VERSOES.md)** (in Portuguese) · Commercial alternatives: **[docs/MERCADO.md](docs/MERCADO.md)** (in Portuguese) · The plan and the 10%: **[docs/PLANO.md](docs/PLANO.md)** (in Portuguese)
 
@@ -19,7 +19,7 @@ Build from scratch: **[PLAYBOOK.en.md](PLAYBOOK.en.md)** · Versions 1, 2, and 3
 Paste this into Claude Code or Codex:
 
 ```text
-Read the repository at https://github.com/inematds/restaurante-automatico (README, docs/PLANO.md, docs/VERSOES.md, and docs/CONFIGURAR.md). Explain in plain language what it does, what it doesn't do, and whether it's a good fit for my restaurant. Don't install or change anything until I say yes. Once I approve, download it to a folder on my computer, run the tests, start the demo, and walk me through each screen. Then ask me about my tables, menu items, recipes, and suppliers, and fill out the configuration with me.
+Read the repository at https://github.com/linnoff88-dev/arckhe-restaurante-automatico (README, docs/PLANO.md, docs/VERSOES.md, and docs/CONFIGURAR.md). Explain in plain language what it does, what it doesn't do, and whether it's a good fit for my restaurant. Don't install or change anything until I say yes. Once I approve, download it to a folder on my computer, run the tests, start the demo, and walk me through each screen. Then ask me about my tables, menu items, recipes, and suppliers, and fill out the configuration with me.
 ```
 
 ---
@@ -29,7 +29,7 @@ Read the repository at https://github.com/inematds/restaurante-automatico (READM
 Requires Python 3.10 or later. No packages to install. Tested on Linux with Python 3.12.
 
 ```sh
-git clone https://github.com/inematds/restaurante-automatico
+git clone https://github.com/linnoff88-dev/arckhe-restaurante-automatico
 cd restaurante-automatico
 ./restaurante demo
 ```
@@ -101,7 +101,7 @@ Run each one on a fresh demo instance. The second uses the screenshots from the 
 - **It doesn’t take card payments on screen**, accept iFood orders, or handle delivery.
 - **The camera can’t detect people yet.** The rules and alerts are in place and were tested with a simulated camera. The person detector still needs to be connected.
 - **Alerts on “Painel” only sound while the page is open.**
-- The integration with [reserva-restaurante](https://github.com/inematds/reserva-restaurante) was tested only with a simulated server.
+- The integration with [reserva-restaurante](https://github.com/linnoff88-dev/reserva-restaurante) was tested only with a simulated server.
 - The screens are available only in Portuguese, and payments use Brazil’s Pix system.
 - It hasn’t been tested on Windows or used in an actual restaurant.
 
@@ -111,4 +111,4 @@ The server listens only on the computer running it. For phone access, see [Enabl
 
 ## License
 
-[MIT](LICENSE). Free and open source, on [INEMA.CLUB](https://inema.club).
+[MIT](LICENSE). Free and open source, on [ARCKHÉ AI](https://arckhe).

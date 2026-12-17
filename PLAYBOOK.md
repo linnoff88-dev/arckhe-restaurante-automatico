@@ -50,7 +50,7 @@ A ideia é esta: **os testes são o contrato**. Você copia os testes e o exempl
 Objetivo: começar com o alvo definido. Quem faz: 🧠 você.
 
 ```sh
-git clone https://github.com/inematds/restaurante-automatico modelo
+git clone https://github.com/linnoff88-dev/arckhe-restaurante-automatico modelo
 mkdir meu-restaurante && cd meu-restaurante && git init
 mkdir src web camera
 cp -r ../modelo/tests ../modelo/exemplos ../modelo/VERSION ../modelo/.gitignore .
